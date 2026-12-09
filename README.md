@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `berth` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # berth
 
 **OAuth `redirect_uri` validated by exact match — authorization-code hijack proven blocked both ways in CI.**
